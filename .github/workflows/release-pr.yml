@@ -11,7 +11,7 @@ on:
         required: true
 jobs:
   Test:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.CI_RUNNER }}
     steps:
       - uses: compucorp/release-pr-action@1.0.0
         with:
