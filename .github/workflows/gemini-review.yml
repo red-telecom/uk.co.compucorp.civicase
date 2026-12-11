@@ -12,7 +12,7 @@ jobs:
     # Skip automated release PRs (RC branches end with "-rc")
     if: ${{ !endsWith(github.head_ref, '-rc') }}
     timeout-minutes: 5
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.CI_RUNNER }}
     steps:
       - name: Post /gemini review comment
         env:
