@@ -8,7 +8,7 @@ env:
 jobs:
   run-linters:
 
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.CI_RUNNER }}
 
     steps:
     - uses: actions/checkout@v2
